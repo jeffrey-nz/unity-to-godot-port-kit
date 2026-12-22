@@ -1,0 +1,16 @@
+
+HKEY_CURRENT_USER\Software\Example Studio\Example Game
+    Screenmanager Stereo 3D_h1665754519    REG_DWORD    0x1
+    Screenmanager Resolution Width_h182942802    REG_DWORD    0x640
+    Screenmanager Resolution Height_h2627697771    REG_DWORD    0x384
+    Screenmanager Fullscreen mode_h3630240806    REG_DWORD    0x3
+    UnitySelectMonitor_h17969598    REG_DWORD    0x1
+    unity.player_session_count_h922449978    REG_BINARY    3700
+    settings.music_on_h815779249    REG_DWORD    0x1
+    settings.volume_step_h3065995243    REG_DWORD    0x6
+    score.delta_h3857425755    REG_DWORD    0xfffffff6
+    player.venue_h2784561877    REG_BINARY    626C756500
+    player.name_h2427382175    REG_BINARY    5A6FC3AB00
+    notes_h180094982    REG_SZ    not a type PlayerPrefs writes
+
+HKEY_CURRENT_USER\Software\Example Studio\Example Game\A Subkey
